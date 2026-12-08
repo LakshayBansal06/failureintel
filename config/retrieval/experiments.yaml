@@ -1,0 +1,15 @@
+# Retrieval configurations (blueprint Section 7 ablation table + Section 12 ablations).
+# Every config is applied with the same access-control and as-of visibility filters (leakage control).
+baselines:
+  B0: {label: "BM25 only", bm25: true, dense: false, rerank: false, graph: false, temporal: false, structured: false, outcome: false}
+  B1: {label: "Dense vector only", bm25: false, dense: true, rerank: false, graph: false, temporal: false, structured: false, outcome: false}
+  B2: {label: "Hybrid BM25 + dense", bm25: true, dense: true, rerank: false, graph: false, temporal: false, structured: false, outcome: false}
+  B3: {label: "Hybrid + cross-encoder rerank", bm25: true, dense: true, rerank: true, graph: false, temporal: false, structured: false, outcome: false}
+  B4: {label: "B3 + temporal, structured and graph", bm25: true, dense: true, rerank: true, graph: true, temporal: true, structured: true, outcome: false}
+  B5: {label: "B4 + outcome-aware ranking", bm25: true, dense: true, rerank: true, graph: true, temporal: true, structured: true, outcome: true}
+ablations:
+  B5-no-graph: {base: B5, graph: false, label: "B5 without graph expansion"}
+  B5-no-temporal: {base: B5, temporal: false, label: "B5 without temporal compatibility"}
+  B5-no-outcome: {base: B5, outcome: false, label: "B5 without outcome-aware ranking (= B4)"}
+  B5-no-rerank: {base: B5, rerank: false, label: "B5 without reranker"}
+  B5-no-verifier: {base: B5, verifier: false, label: "B5 without claim verification (answer metrics only)"}

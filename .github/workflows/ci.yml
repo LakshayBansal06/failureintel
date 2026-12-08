@@ -1,0 +1,47 @@
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      # the ONNX embedding and reranker models (~150 MB) are downloaded once and reused between runs
+      - uses: actions/cache@v4
+        with:
+          path: data/models
+          key: onnx-models-${{ hashFiles('services/retrieval/models.py') }}
+      - run: uv venv -p 3.12 .venv && uv pip install -p .venv/bin/python -e ".[models,ocr,mlops,dev]"
+      - run: .venv/bin/ruff check apps services ml evaluation scripts tests
+      - name: Seed synthetic casebook, build indexes, train sensor models
+        run: .venv/bin/python -m scripts.seed
+      - name: Unit and integration tests
+        run: .venv/bin/python -m pytest -W ignore::DeprecationWarning
+      # the NASA IMS real-data tests skip here: the 6 GB archive is not downloaded in CI
+
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults: { run: { working-directory: apps/web } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci
+      - run: npx tsc -b --noEmit
+      - run: npm run lint
+      - run: npm run format:check
+      - run: npm test
+      - run: npm run build

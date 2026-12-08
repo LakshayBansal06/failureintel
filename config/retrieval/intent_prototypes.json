@@ -1,0 +1,698 @@
+{
+ "source": "DEV benchmark split only (masked IDs and dates)",
+ "prototypes": [
+  {
+   "question_id": "Q-001",
+   "category": "single_incident",
+   "text": "What symptoms were reported in incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-002",
+   "category": "single_incident",
+   "text": "Which component was affected in incident the incident on the machine?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-004",
+   "category": "single_incident",
+   "text": "What symptoms were reported in incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-005",
+   "category": "single_incident",
+   "text": "Which component was affected in incident the incident on the machine?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-008",
+   "category": "single_incident",
+   "text": "Which component was affected in incident the incident on the machine?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-011",
+   "category": "single_incident",
+   "text": "Which component was affected in incident the incident on the machine?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-014",
+   "category": "single_incident",
+   "text": "Which component was affected in incident the incident on the machine?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-016",
+   "category": "single_incident",
+   "text": "What symptoms were reported in incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-017",
+   "category": "single_incident",
+   "text": "Which component was affected in incident the incident on the machine?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-018",
+   "category": "single_incident",
+   "text": "What maintenance action was taken for incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-020",
+   "category": "single_incident",
+   "text": "Which component was affected in incident the incident on the machine?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-021",
+   "category": "single_incident",
+   "text": "What maintenance action was taken for incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-022",
+   "category": "single_incident",
+   "text": "What symptoms were reported in incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-024",
+   "category": "single_incident",
+   "text": "What maintenance action was taken for incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-026",
+   "category": "single_incident",
+   "text": "Which component was affected in incident the incident on the machine?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-027",
+   "category": "single_incident",
+   "text": "What maintenance action was taken for incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-028",
+   "category": "single_incident",
+   "text": "What symptoms were reported in incident the incident?",
+   "intent": "lookup",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-031",
+   "category": "cross_incident",
+   "text": "New case on the machine (motor): axial vibration and 2x at the coupling. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-032",
+   "category": "cross_incident",
+   "text": "New case on the machine (motor): impacting and high vibration at the NDE bearing. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-034",
+   "category": "cross_incident",
+   "text": "New case on the machine (fan): impacting and high vibration at the DE bearing. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-037",
+   "category": "cross_incident",
+   "text": "New case on the machine (gearbox): high vibration and high temperature at the gear set. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-038",
+   "category": "cross_incident",
+   "text": "New case on the machine (motor): high vibration and high temperature at the DE bearing. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-042",
+   "category": "cross_incident",
+   "text": "New case on the machine (motor): squeal and high temperature at the DE bearing. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-045",
+   "category": "cross_incident",
+   "text": "New case on the machine (fan): 1x and high vibration at the housing. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-048",
+   "category": "cross_incident",
+   "text": "New case on the machine (motor): axial vibration and high temperature at the coupling. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-050",
+   "category": "cross_incident",
+   "text": "New case on the machine (fan): impacting and high vibration at the housing. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-051",
+   "category": "cross_incident",
+   "text": "New case on the machine (pump): axial vibration and high temperature at the coupling. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-052",
+   "category": "cross_incident",
+   "text": "New case on the machine (fan): squeal and high vibration at the NDE bearing. Which earlier incidents on similar equipment involved the same component and similar symptoms?",
+   "intent": "investigate",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-055",
+   "category": "temporal",
+   "text": "Which repair was applied on the machine before the recurrence reported on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-056",
+   "category": "temporal",
+   "text": "What happened on the machine after the increase monitoring frequency, no corrective work performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-057",
+   "category": "temporal",
+   "text": "Which repair was applied on the machine before the recurrence reported on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-058",
+   "category": "temporal",
+   "text": "What happened on the machine after the increase monitoring frequency, no corrective work performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-060",
+   "category": "temporal",
+   "text": "What happened on the machine after the replace bearing performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-062",
+   "category": "temporal",
+   "text": "What happened on the machine after the increase monitoring frequency, no corrective work performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-063",
+   "category": "temporal",
+   "text": "Which repair was applied on the machine before the recurrence reported on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-064",
+   "category": "temporal",
+   "text": "What happened on the machine after the replace bearing performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-066",
+   "category": "temporal",
+   "text": "What happened on the machine after the replace bearing performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-067",
+   "category": "temporal",
+   "text": "Which repair was applied on the machine before the recurrence reported on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-068",
+   "category": "temporal",
+   "text": "What happened on the machine after the relubricate bearing to specified quantity performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-069",
+   "category": "temporal",
+   "text": "Which repair was applied on the machine before the recurrence reported on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-070",
+   "category": "temporal",
+   "text": "What happened on the machine after the replace bearing performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-071",
+   "category": "temporal",
+   "text": "Which repair was applied on the machine before the recurrence reported on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-076",
+   "category": "temporal",
+   "text": "What happened on the machine after the replace bearing performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-078",
+   "category": "temporal",
+   "text": "What happened on the machine after the replace bearing performed on a date?",
+   "intent": "timeline",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-079",
+   "category": "outcome_aware",
+   "text": "Which interventions for contamination ingress on fans were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-080",
+   "category": "outcome_aware",
+   "text": "Which interventions for mechanical looseness on fans were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-081",
+   "category": "outcome_aware",
+   "text": "Which interventions for mechanical looseness on fans were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-082",
+   "category": "outcome_aware",
+   "text": "Which interventions for lubrication starvation on fans were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-083",
+   "category": "outcome_aware",
+   "text": "Which interventions for shaft misalignment on fans were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-084",
+   "category": "outcome_aware",
+   "text": "Which interventions for rotor unbalance on fans were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-085",
+   "category": "outcome_aware",
+   "text": "Which interventions for gear tooth wear on gearboxs were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-086",
+   "category": "outcome_aware",
+   "text": "Which interventions for mechanical looseness on pumps were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-087",
+   "category": "outcome_aware",
+   "text": "Which interventions for lubrication starvation on pumps were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-088",
+   "category": "outcome_aware",
+   "text": "Which interventions for contamination ingress on fans were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-089",
+   "category": "outcome_aware",
+   "text": "Which interventions for contamination ingress on fans were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-090",
+   "category": "outcome_aware",
+   "text": "Which interventions for mechanical looseness on fans were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-091",
+   "category": "outcome_aware",
+   "text": "Which interventions for lubrication starvation on fans were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-092",
+   "category": "outcome_aware",
+   "text": "Which interventions for shaft misalignment on fans were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-093",
+   "category": "outcome_aware",
+   "text": "Which interventions for shaft misalignment on fans were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-094",
+   "category": "outcome_aware",
+   "text": "Which interventions for outer-race defect on fans were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-095",
+   "category": "outcome_aware",
+   "text": "Which interventions for rotor unbalance on fans were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-096",
+   "category": "outcome_aware",
+   "text": "Which interventions for gear tooth wear on gearboxs were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-097",
+   "category": "outcome_aware",
+   "text": "Which interventions for inner-race defect on motors were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-098",
+   "category": "outcome_aware",
+   "text": "Which interventions for lubrication starvation on motors were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-099",
+   "category": "outcome_aware",
+   "text": "Which interventions for shaft misalignment on motors were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-100",
+   "category": "outcome_aware",
+   "text": "Which interventions for outer-race defect on motors were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-101",
+   "category": "outcome_aware",
+   "text": "Which interventions for lubrication starvation on pumps were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-102",
+   "category": "outcome_aware",
+   "text": "Which interventions for outer-race defect on pumps were unsuccessful or only temporary?",
+   "intent": "outcome_failure",
+   "outcome_intent": "failure"
+  },
+  {
+   "question_id": "Q-103",
+   "category": "outcome_aware",
+   "text": "Which interventions for outer-race defect on pumps were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-104",
+   "category": "outcome_aware",
+   "text": "Which interventions for mechanical seal leakage on pumps were verified successful?",
+   "intent": "outcome_success",
+   "outcome_intent": "success"
+  },
+  {
+   "question_id": "Q-105",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-106",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-107",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-109",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-110",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-111",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-112",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-113",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-114",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-115",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-116",
+   "category": "contradiction",
+   "text": "Which records disagree about the cause of the incident?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-119",
+   "category": "contradiction",
+   "text": "Is there conflicting information about what caused the mechanical seal problem on the machine in January 2023?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-120",
+   "category": "contradiction",
+   "text": "Is there conflicting information about what caused the DE bearing problem on the machine in January 2023?",
+   "intent": "contradiction",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-121",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-123",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-124",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-125",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-127",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-128",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-129",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-130",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-132",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-134",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-135",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-137",
+   "category": "insufficiency",
+   "text": "Can the cause of the incident on the machine be confirmed from the available records?",
+   "intent": "confirm",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-141",
+   "category": "sensor_document",
+   "text": "Do the sensor anomalies on the machine before the incident align with the documented inspection findings?",
+   "intent": "sensor",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-142",
+   "category": "sensor_document",
+   "text": "Do the sensor anomalies on the machine before the incident align with the documented inspection findings?",
+   "intent": "sensor",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-150",
+   "category": "sensor_document",
+   "text": "What did the vibration trend on the machine show in the weeks before a date, and what was found?",
+   "intent": "sensor",
+   "outcome_intent": "any"
+  },
+  {
+   "question_id": "Q-151",
+   "category": "sensor_document",
+   "text": "What did the vibration trend on the machine show in the weeks before a date, and what was found?",
+   "intent": "sensor",
+   "outcome_intent": "any"
+  }
+ ]
+}

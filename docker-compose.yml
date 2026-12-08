@@ -1,0 +1,59 @@
+# "full" profile: external stores. The default "lite" profile needs none of these.
+name: failureintel
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment: { POSTGRES_USER: failureintel, POSTGRES_PASSWORD: failureintel, POSTGRES_DB: failureintel }
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U failureintel"], interval: 5s, retries: 20 }
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    ports: ["6333:6333"]
+    volumes: [qdrant:/qdrant/storage]
+    healthcheck: { test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"], interval: 5s, retries: 20 }
+  opensearch:
+    image: opensearchproject/opensearch:2.17.1
+    environment:
+      discovery.type: single-node
+      DISABLE_SECURITY_PLUGIN: "true"
+      OPENSEARCH_JAVA_OPTS: "-Xms512m -Xmx512m"
+    ports: ["9200:9200"]
+    volumes: [opensearch:/usr/share/opensearch/data]
+    healthcheck: { test: ["CMD-SHELL", "curl -fs http://localhost:9200/_cluster/health || exit 1"], interval: 10s, retries: 30 }
+  neo4j:
+    image: neo4j:5.24-community
+    environment: { NEO4J_AUTH: neo4j/change-me-neo4j, NEO4J_server_memory_heap_max__size: 512m }
+    ports: ["7474:7474", "7687:7687"]
+    volumes: [neo4j:/data]
+    healthcheck: { test: ["CMD-SHELL", "wget -qO- http://localhost:7474 || exit 1"], interval: 10s, retries: 30 }
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+    healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 5s, retries: 20 }
+  minio:
+    image: minio/minio:RELEASE.2024-10-13T13-34-11Z
+    command: server /data --console-address ":9001"
+    environment: { MINIO_ROOT_USER: failureintel, MINIO_ROOT_PASSWORD: change-me-minio }
+    ports: ["9000:9000", "9001:9001"]
+    volumes: [minio:/data]
+    healthcheck: { test: ["CMD", "mc", "ready", "local"], interval: 10s, retries: 20 }
+  api:
+    build: { context: ., dockerfile: infrastructure/docker/api.Dockerfile }
+    env_file: .env
+    environment:
+      FI_PROFILE: full
+      FI_DATABASE_URL: postgresql+psycopg://failureintel:failureintel@postgres:5432/failureintel
+      FI_QDRANT_URL: http://qdrant:6333
+      FI_OPENSEARCH_URL: http://opensearch:9200
+      FI_NEO4J_URI: bolt://neo4j:7687
+      FI_REDIS_URL: redis://redis:6379/0
+    ports: ["8000:8000"]
+    depends_on: { postgres: { condition: service_healthy }, qdrant: { condition: service_healthy }, opensearch: { condition: service_healthy }, neo4j: { condition: service_healthy }, redis: { condition: service_healthy } }
+    profiles: ["app"]
+  web:
+    build: { context: apps/web, dockerfile: ../../infrastructure/docker/web.Dockerfile }
+    ports: ["8080:80"]
+    depends_on: [api]
+    profiles: ["app"]
+volumes: { pgdata: {}, qdrant: {}, opensearch: {}, neo4j: {}, minio: {} }

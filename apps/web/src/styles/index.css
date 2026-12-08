@@ -1,0 +1,180 @@
+@import "@fontsource/barlow-condensed/500.css";
+@import "@fontsource/barlow-condensed/600.css";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------------------- tokens */
+:root,
+[data-theme="dark"] {
+  --obsidian: 11 13 16; /* #0B0D10 */
+  --graphite: 17 20 24; /* #111418 */
+  --panel: 22 26 31; /* #161A1F */
+  --raised: 28 33 39; /* #1C2127 */
+  --hairline: 38 44 51; /* #262C33 */
+  --bone: 232 228 220; /* #E8E4DC */
+  --steel: 154 163 173; /* #9AA3AD */
+  --dim: 131 140 149; /* tertiary, lifted from #667079 to keep AA on panel */
+  --amber: 242 162 58; /* #F2A23A forge amber */
+  --amber-ink: 11 13 16;
+  --cyan: 79 209 197; /* #4FD1C5 telemetry */
+  --vermilion: 229 83 61; /* #E5533D */
+  --ochre: 217 177 59; /* #D9B13B */
+  --moss: 107 191 122; /* #6BBF7A */
+  --slate: 124 135 148; /* #7C8794 */
+  --inner-hi: 255 255 255;
+  --grid-line: 255 255 255;
+  --canvas-bg: #0b0d10;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  /* "paper": warm technical drafting stock */
+  --obsidian: 241 238 231;
+  --graphite: 233 229 220;
+  --panel: 248 246 241;
+  --raised: 255 254 251;
+  --hairline: 206 200 188;
+  --bone: 28 30 33;
+  --steel: 74 80 88;
+  --dim: 98 104 112;
+  --amber: 176 98 8; /* darkened for AA on paper */
+  --amber-ink: 255 254 251;
+  --cyan: 14 120 112;
+  --vermilion: 178 48 30;
+  --ochre: 138 104 8;
+  --moss: 46 122 63;
+  --slate: 92 102 114;
+  --inner-hi: 255 255 255;
+  --grid-line: 0 0 0;
+  --canvas-bg: #f1eee7;
+  color-scheme: light;
+}
+
+/* ---------------------------------------------------------------- base */
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-obsidian text-bone font-sans text-base antialiased;
+    font-feature-settings: "ss02", "cv01";
+  }
+  .font-mono,
+  .tnum,
+  td,
+  .num {
+    font-variant-numeric: tabular-nums slashed-zero;
+  }
+  ::selection {
+    background: rgb(var(--amber) / 0.35);
+    color: rgb(var(--bone));
+  }
+  :focus {
+    outline: none;
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--amber));
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  /* restyled scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--hairline)) transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: rgb(var(--hairline));
+    border-radius: 2px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: rgb(var(--slate));
+  }
+  input[type="date"]::-webkit-calendar-picker-indicator,
+  input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.7) sepia(1) hue-rotate(350deg) saturate(3);
+    cursor: pointer;
+  }
+  [data-theme="light"] input[type="date"]::-webkit-calendar-picker-indicator,
+  [data-theme="light"] input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    filter: none;
+  }
+  input[type="range"] {
+    accent-color: rgb(var(--amber));
+  }
+}
+
+@layer components {
+  .micro {
+    @apply font-mono text-2xs uppercase tracking-micro text-dim;
+  }
+  .label {
+    @apply font-mono text-xs uppercase tracking-label text-steel;
+  }
+  .hairline {
+    @apply border border-hairline;
+  }
+  .surface {
+    @apply bg-panel border border-hairline shadow-panel rounded-sm;
+  }
+  .field {
+    @apply h-8 w-full rounded-xs border border-hairline bg-graphite px-2.5 text-base text-bone placeholder:text-dim
+      transition-colors duration-150 ease-instrument hover:border-slate focus-visible:border-amber;
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgb(var(--grid-line) / 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(var(--grid-line) / 0.025) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
+
+/* corner ticks for instrument panels */
+.ticks {
+  position: relative;
+}
+.ticks::before,
+.ticks::after {
+  content: "";
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  pointer-events: none;
+  border-color: rgb(var(--steel) / 0.55);
+}
+.ticks::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1px solid;
+  border-left: 1px solid;
+}
+.ticks::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 1px solid;
+  border-right: 1px solid;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

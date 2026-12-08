@@ -1,0 +1,53 @@
+{
+ "living-bearing": {
+  "median": 60,
+  "min": 60,
+  "samples": [
+   60.1,
+   60,
+   60,
+   60
+  ]
+ },
+ "asset-explorer": {
+  "median": 60,
+  "min": 60,
+  "samples": [
+   60,
+   60,
+   60,
+   60
+  ]
+ },
+ "knowledge-graph": {
+  "median": 60,
+  "min": 54.9,
+  "samples": [
+   60,
+   60,
+   54.9,
+   61.2,
+   60
+  ]
+ },
+ "sensor-waterfall": {
+  "median": 60,
+  "min": 59.9,
+  "samples": [
+   60,
+   59.9,
+   60,
+   59.9
+  ]
+ },
+ "evidence-constellation": {
+  "median": 60,
+  "min": 60,
+  "samples": [
+   60,
+   60,
+   60,
+   60
+  ]
+ }
+}

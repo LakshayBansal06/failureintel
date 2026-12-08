@@ -1,0 +1,50 @@
+What's the full history on PMP-207? Anything repeat on it?
+When was the last time MTR-104 was opened up and what did they find?
+Has PMP-109 had any seal or lube issues, or is it all bearing stuff?
+Show me every work order on GBX-112 from the last 12 months.
+FAN-310 keeps getting flagged. What's been done to it so far and did any of it stick?
+Did anyone ever write up a failure report for MTR-302? What was the root cause they landed on?
+How many times has PMP-314 had its drive end bearing replaced?
+What did the last inspection note say about MTR-201?
+Was there ever a misalignment finding on PMP-205 after a rebuild?
+Give me the timeline for GBX-113, from first problem to latest fix.
+Pump is running hot at the DE bearing and there's a high-pitched whine. What's usually behind that in our records?
+MTR-105 has 1x peak way up but the bearings look fine. Imbalance or something else?
+We see 2x running speed with axial vibration on a motor. Misalignment or looseness? How do I tell from past cases?
+Grease coming out looks gray and gritty on a fan bearing. Contamination or wear? Have we seen this before?
+Vibration is noisy and spiky at high frequency on PMP-210 but overall level is low. Early bearing defect?
+Motor trips on high vibration only after about 20 minutes of running. Anything in the records like that?
+Seeing sidebands around the gear mesh frequency on a gearbox. Is that what we saw before the GBX-112 failure?
+Fan is rumbling and the housing is hot but the vibration numbers are normal. What could that be?
+Ball pass frequency outer peaks on PMP-108, which race is it and how bad is it based on similar past cases?
+Intermittent knocking on a pump at startup that goes away when warm. Ever happened here?
+Which is worse for bearing failures, the pumps or the fans?
+Compare MTR-101 and MTR-104. Same failure modes or different?
+Did bearing failures go up or down this year compared to last year?
+PMP-206 and PMP-207 are the same duty. Why does one fail so much more often?
+Which gearbox has the shorter run between repairs, GBX-112 or GBX-113?
+How do the failures on the 300-series motors differ from the 100-series?
+Compare lubrication-related failures in summer versus winter.
+Between FAN-308 and FAN-313, which one had more unplanned downtime from imbalance?
+PMP-110 is showing early inner race wear. What should I do this week?
+Do I replace the bearing on MTR-202 now or can it run until the next shutdown? What did we do last time in a similar case?
+What's the right regrease interval for the fan bearings according to our manuals?
+After the misalignment fix on PMP-205, what checks should I run to make sure it's really sorted?
+Which machines should I put on the inspection list for tomorrow based on the latest findings?
+What's the correct torque for the coupling bolts on GBX-113 and who signed off on the last tightening?
+We found looseness on FAN-311's base. What's the follow-up procedure and what spares do I need to pull?
+What do I tell the night shift to watch on PMP-314 until the bearing arrives?
+What was the highest vibration reading ever recorded on PMP-109 and when?
+Is MTR-301's vibration trending up over the last three months?
+What are the alarm and trip limits for the pump DE bearings and was PMP-207 ever over them?
+What was the vibration on FAN-309 right before and right after the last balance job?
+Give me the overall velocity readings on MTR-204 for the past two weeks. Any days that look off?
+Which machines are currently above their alert level on any sensor?
+What did we spend on bearings for the pumps last quarter?
+Is PMP-999 due for a bearing change?
+Is the SKF bearing in MTR-105 still under warranty, and can we claim it back?
+When will PMP-207 fail next?
+What happened to MTR-203 last March?
+Who's the best vendor for rewinding motors in our area?
+What's the root cause of the 2027 outage on FAN-312?
+Can you write me a Python script to scrape the vibration sensor feed?

@@ -1,0 +1,10 @@
+{
+ "note": "Grades for the FIRST run, before any change made after seeing these questions. Graded by the project author against the cited records using docs/independent_question_kit.md: C=correct, P=partly correct, W=wrong, R=correct refusal, WR=wrong refusal, U=refusal whose correctness could not be checked from the records.",
+ "grades": {
+  "1":"P","2":"P","3":"P","4":"W","5":"P","6":"C","7":"W","8":"P","9":"P","10":"P",
+  "11":"U","12":"W","13":"C","14":"P","15":"P","16":"U","17":"W","18":"U","19":"P","20":"U",
+  "21":"W","22":"P","23":"W","24":"P","25":"W","26":"W","27":"W","28":"P","29":"W","30":"P",
+  "31":"W","32":"W","33":"R","34":"W","35":"P","36":"W","37":"W","38":"W","39":"W","40":"W",
+  "41":"WR","42":"W","43":"W","44":"W","45":"W","46":"W","47":"R","48":"W","49":"W","50":"W"
+ }
+}
